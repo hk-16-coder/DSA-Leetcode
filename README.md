@@ -301,4 +301,8 @@ Solutions organized by topic.
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/hk-16-coder/DSA-Leetcode/tree/master/0743-network-delay-time) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/hk-16-coder/DSA-Leetcode/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
