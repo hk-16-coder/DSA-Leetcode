@@ -304,5 +304,6 @@ Solutions organized by topic.
 ## Database
 |  |
 | ------- |
+| [0584-find-customer-referee](https://github.com/hk-16-coder/DSA-Leetcode/tree/master/0584-find-customer-referee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/hk-16-coder/DSA-Leetcode/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
