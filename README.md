@@ -281,6 +281,7 @@ Solutions organized by topic.
 | [0802-find-eventual-safe-states](https://github.com/hk-16-coder/DSA-Leetcode/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/hk-16-coder/DSA-Leetcode/tree/master/0841-keys-and-rooms) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/hk-16-coder/DSA-Leetcode/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [1615-maximal-network-rank](https://github.com/hk-16-coder/DSA-Leetcode/tree/master/1615-maximal-network-rank) |
 | [1971-find-if-path-exists-in-graph](https://github.com/hk-16-coder/DSA-Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [3310-remove-methods-from-project](https://github.com/hk-16-coder/DSA-Leetcode/tree/master/3310-remove-methods-from-project) |
 ## Topological Sort
