@@ -261,6 +261,7 @@ Solutions organized by topic.
 | [1319-number-of-operations-to-make-network-connected](https://github.com/hk-16-coder/DSA-Leetcode/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1971-find-if-path-exists-in-graph](https://github.com/hk-16-coder/DSA-Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [3310-remove-methods-from-project](https://github.com/hk-16-coder/DSA-Leetcode/tree/master/3310-remove-methods-from-project) |
+| [3820-pythagorean-distance-nodes-in-a-tree](https://github.com/hk-16-coder/DSA-Leetcode/tree/master/3820-pythagorean-distance-nodes-in-a-tree) |
 ## Union-Find
 |  |
 | ------- |
@@ -308,4 +309,8 @@ Solutions organized by topic.
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/hk-16-coder/DSA-Leetcode/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [0584-find-customer-referee](https://github.com/hk-16-coder/DSA-Leetcode/tree/master/0584-find-customer-referee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/hk-16-coder/DSA-Leetcode/tree/master/1757-recyclable-and-low-fat-products) |
+## Tree
+|  |
+| ------- |
+| [3820-pythagorean-distance-nodes-in-a-tree](https://github.com/hk-16-coder/DSA-Leetcode/tree/master/3820-pythagorean-distance-nodes-in-a-tree) |
 <!---LeetCode Topics End-->
